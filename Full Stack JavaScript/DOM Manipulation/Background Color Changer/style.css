@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: red;
+}
+
+.container{
+    display:flex;
+    justify-content: space-around;
+    align-items: first center;
+    margin-top: 150px;
+    height:300px;
+    width:400px;
+    background-color: black;
+}
+
+.box{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    border:2px solid black;
+    height: 50px;
+    width:50px;
+    cursor: pointer;
+}
+
+.red{
+    background-color:red;
+}
+.blue{
+    background-color:blue;
+}
+.green{
+    background-color:green;
+}
+.yellow{
+    background-color:yellow;
+}
+.orange{
+    background-color:orange;
+}
+.violet{
+    background-color:violet;
+}

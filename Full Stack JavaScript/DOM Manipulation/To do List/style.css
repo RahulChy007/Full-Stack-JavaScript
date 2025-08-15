@@ -1,0 +1,81 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #000;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    width: 700px;
+}
+
+form input {
+    text-align: center;
+    width: 600px;
+    height: 40px;
+    margin: 5px;
+    padding: 5px;
+    border-radius: 45px;
+    font-size: 20px;
+    font-weight: 600;
+    box-shadow: 0 0 25px #ffffffc4;
+    background-color: #fdfcfcf1;
+    border: none;
+}
+
+.todos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    margin: 3px;
+}
+
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 600px;
+    height: 40px;
+    margin: 10px;
+    padding: 15px;
+    border-radius: 45px;
+    font-size: 20px;
+    font-weight: 600;
+    box-shadow: 0 0 25px #ffffffc4;
+    background-color: #fdfcfcf1;
+}
+
+.todo-item span {
+    margin-right: 10px; /* Add some space between text and delete button */
+}
+
+.todo-item .delete {
+    font-family: sans-serif;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    width: 20px;
+    height:20px;
+    padding: 5px;
+    border-radius: 40%;
+    cursor: pointer; /* Add pointer cursor to indicate delete action */
+}
+
+.todo-item .delete:hover{
+    background-color: rgba(0, 0, 0, 0.205);
+}
+

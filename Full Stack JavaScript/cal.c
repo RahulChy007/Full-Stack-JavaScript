@@ -1,0 +1,33 @@
+#include<stdio.h>
+
+int main() {
+    char operation;
+    float num1, num2;
+
+    printf("Enter operation (+, -, *, /): ");
+    scanf("%c", &operation);
+
+    printf("Enter two numbers: ");
+    scanf("%f %f", &num1, &num2);
+
+    switch(operation) {
+        case '+':
+            printf("%.2f + %.2f = %.2f", num1, num2, num1 + num2);
+            break;
+        case '-':
+            printf("%.2f - %.2f = %.2f", num1, num2, num1 - num2);
+            break;
+        case '*':
+            printf("%.2f * %.2f = %.2f", num1, num2, num1 * num2);
+            break;
+        case '/':
+            if(num2 != 0)
+                printf("%.2f / %.2f = %.2f", num1, num2, num1 / num2);
+            else
+                printf("Error! Division by zero!");
+            break;
+        default:
+            printf("Invalid operation!");
+    }
+    return 0;
+}

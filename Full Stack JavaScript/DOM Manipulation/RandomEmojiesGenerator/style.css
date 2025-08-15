@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #a89595;
+    display: flex;
+    justify-content: center;
+}
+
+.emoji{
+    font-size: 300px;
+}
